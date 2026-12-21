@@ -4,6 +4,13 @@ Every release of `@lucasmarkes/hairline`. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow
 [semver](https://semver.org/).
 
+## Unreleased
+
+### Added
+
+- A root `plugin.json`, so `kiro-cli powers install` installs
+  `hairline-create` and `hairline-adopt` from a clone as a Kiro power.
+
 ## 0.5.1 - 2026-10-14
 
 ### Added

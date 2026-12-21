@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hairline",
+  "displayName": "Hairline",
+  "description": "Draw isometric line figures that answer the pointer, or adopt an SVG as one, on the engine of @lucasmarkes/hairline.",
+  "author": {
+    "name": "Lucas Marques",
+    "url": "https://github.com/lucasmarkes"
+  },
+  "homepage": "https://hairline.lucasmarkes.com",
+  "repository": "https://github.com/lucasmarkes/hairline",
+  "license": "MIT",
+  "keywords": ["svg", "isometric", "illustration", "interactive", "pointer", "animation"]
+}
