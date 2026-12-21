@@ -150,6 +150,13 @@ Then type the command with an idea in the agent:
 
 It offers two or three concepts, draws the one you pick, checks it against the rules and in a browser, and hands over `hairline-<name>.html`: one file with no dependencies that opens from disk. It runs on any agent that reads skills: Claude Code, Cursor, Codex and others.
 
+In Kiro, install both skills as a power from a clone of this repo:
+
+```sh
+git clone https://github.com/lucasmarkes/hairline.git
+kiro-cli powers install ./hairline
+```
+
 With a drawing you already have, an icon or a logo as an SVG, `hairline-adopt` reads it, rebuilds its object as a figure with its proportions and its parts, and proposes what the pointer does to it:
 
 ```
